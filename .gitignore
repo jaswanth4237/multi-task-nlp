@@ -1,0 +1,20 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+venv/
+env/
+.venv/
+.env/
+
+# MLflow tracking and datasets
+mlruns/
+data/
+
+# OS generated files
+.DS_Store
+Thumbs.db
